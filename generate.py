@@ -58,6 +58,10 @@ P["header_inactive"] = rgb("#150f0b")
 P["hover"] = rgb(PALETTE["icon_main_end"])
 
 LOOKANDFEEL_ID = "org.kvorschk.arrakis.desktop"
+AUTHORS = [
+    {"Name": "Ryan Wolfe (kvorschk)"},
+    {"Name": "OpenCode (DeepSeek V4.1 Flash 1214)"},
+]
 WALLPAPERS = [
     ("Arrakis", "Arrakis — Worm Stampede", "1-worm-stampede.jpg", "Arrakis"),
     ("ArrakisWormEncounter", "Arrakis — Worm Encounter", "2-worm-encounter.jpg", "Arrakis Worm Encounter"),
@@ -212,7 +216,7 @@ def generate_desktop_theme() -> None:
     ])
     metadata = {
         "KPlugin": {
-            "Authors": [{"Name": "Arrakis for KDE"}],
+            "Authors": AUTHORS,
             "Description": "Arrakis — warm spice-and-sandstone theme for KDE Plasma",
             "EnabledByDefault": False,
             "Id": "Arrakis",
@@ -291,7 +295,7 @@ def generate_wallpapers() -> None:
             dst.write_bytes(src.read_bytes())
         metadata = {
             "KPlugin": {
-                "Authors": [{"Name": "Arrakis for KDE"}],
+                "Authors": AUTHORS,
                 "Description": f"{short} wallpaper from the Omarchy Arrakis theme",
                 "Id": wid,
                 "License": "GPL-2.0-only",
@@ -657,7 +661,7 @@ def generate_look_and_feel() -> None:
     metadata = {
         "KPackageStructure": "Plasma/LookAndFeel",
         "KPlugin": {
-            "Authors": [{"Name": "Arrakis for KDE"}],
+            "Authors": AUTHORS,
             "Description": "Arrakis — warm spice-and-sandstone KDE theme based on the Omarchy Arrakis theme",
             "EnabledByDefault": False,
             "Id": LOOKANDFEEL_ID,

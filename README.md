@@ -99,6 +99,10 @@ Plasma session.
 - **Arrakis palette and wallpapers** — adapted from
   [kvorschk/omarchy-arrakis-theme](https://github.com/kvorschk/omarchy-arrakis-theme)
   (GPL-2.0-only; third-party assets remain under their own terms).
+- **KDE Plasma implementation** — built with [OpenCode](https://opencode.ai)
+  (DeepSeek V4.1 Flash 1214) in collaboration with Ryan Wolfe (`kvorschk`):
+  generation script, KDE color scheme, Plasma style, global theme package,
+  custom splash screen, wallpaper packages, and install/apply scripts.
 - **KDE Breeze Plasma style** — panel background geometry is derived from the
   Breeze default Plasma style (LGPL-2.0-or-later).
 - **KDE Breeze Splash.qml** — the Arrakis splash is based on Breeze's

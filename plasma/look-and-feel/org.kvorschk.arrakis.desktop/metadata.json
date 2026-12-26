@@ -3,7 +3,10 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Arrakis for KDE"
+                "Name": "Ryan Wolfe (kvorschk)"
+            },
+            {
+                "Name": "OpenCode (DeepSeek V4.1 Flash 1214)"
             }
         ],
         "Description": "Arrakis \u2014 warm spice-and-sandstone KDE theme based on the Omarchy Arrakis theme",

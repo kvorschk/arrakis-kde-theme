@@ -2,7 +2,10 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Arrakis for KDE"
+                "Name": "Ryan Wolfe (kvorschk)"
+            },
+            {
+                "Name": "OpenCode (DeepSeek V4.1 Flash 1214)"
             }
         ],
         "Description": "Arrakis Worm Encounter wallpaper from the Omarchy Arrakis theme",
