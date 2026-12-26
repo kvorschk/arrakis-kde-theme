@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Arrakis for KDE"
+            }
+        ],
+        "Description": "Arrakis Lone Wanderer wallpaper from the Omarchy Arrakis theme",
+        "Id": "ArrakisLoneWanderer",
+        "License": "GPL-2.0-only",
+        "Name": "Arrakis \u2014 Lone Wanderer"
+    }
+}

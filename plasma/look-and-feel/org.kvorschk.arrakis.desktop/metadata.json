@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Arrakis for KDE"
+            }
+        ],
+        "Description": "Arrakis \u2014 warm spice-and-sandstone KDE theme based on the Omarchy Arrakis theme",
+        "EnabledByDefault": false,
+        "Id": "org.kvorschk.arrakis.desktop",
+        "License": "GPL-2.0-only",
+        "Name": "Arrakis",
+        "Version": "1.0.0"
+    }
+}

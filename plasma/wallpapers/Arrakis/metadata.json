@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Arrakis for KDE"
+            }
+        ],
+        "Description": "Arrakis wallpaper from the Omarchy Arrakis theme",
+        "Id": "Arrakis",
+        "License": "GPL-2.0-only",
+        "Name": "Arrakis \u2014 Worm Stampede"
+    }
+}
